@@ -1,0 +1,210 @@
+body{
+  background-color: #0d0d0d;
+  color: white;
+}
+
+
+/* HEADER */
+.web-header{
+  text-align: center;
+  margin: 0 auto 55px auto;
+  max-width: 900px;
+  padding: 0 20px;
+}
+.web-header h1{
+  font-family: 'Great Vibes', cursive;
+  font-size: 96px;
+  font-weight: 400;
+  color: rgb(235, 147, 172);
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.web-header p{
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+.web-header p{
+  margin-top: 10px;
+  opacity: 0.85;
+  font-weight: 300;
+}
+.container{
+     width: 100%;
+     height: 100vh;
+     background-color: #000000;
+}
+
+nav{
+    display: flex;
+     width: 100%;
+     margin: auto;
+     align-items: center;
+     padding: 100px 100;
+     justify-content: space-between;
+ 
+ 
+     background: rgba(235, 147, 172, 0.15);  /* couleur de la bande rose */
+     backdrop-filter: blur(50px);  /* Ajoute un effet de flou pour améliorer le style */
+     border-bottom: 1px solid rgba(235,147,172,0.25);
+}
+
+nav ul li {
+     display: inline-block;  /* Affiche les éléments de liste (li) en ligne pour qu'ils soient côte à côte */
+     list-style: none;  /* Supprime les puces par défaut (points) des éléments de liste */
+     margin: 0px 20px;  /* taille de la bande rose (espace autour de chaque élément) */
+}
+
+/**/ /* --- DÉBUT DE LA MODIFICATION POUR LE TEXTE BLANC --- */
+nav ul li a {
+    color: rgb(255, 255, 255);  /* Définit la couleur du texte des liens (HOME, PROJECTS, etc.) en blanc */
+    text-decoration: none;      /* Supprime le soulignement par défaut des liens */
+}
+ /* --- FIN DE LA MODIFICATION --- */
+
+
+nav ul li a:hover{
+     color: rgb(235, 147, 172);  /* quand tu survole ça donne du rose */
+     transform: scale(3);  /* Agrandit l'élément survolé (attention, scale(3) est très grand !) */
+}
+
+.logo{
+     color: rgb(235, 147, 172) ; /* PORT en rose */
+     font-size: 40px;
+     animation: slideright 1s ease forwards;
+     z-index: 1;
+}
+.blue{
+     color: rgb(255, 255, 255); /* folio en blanc */
+     font-size: 25px;
+}
+span{
+     color: rgb(255, 255, 255);
+}
+
+.Follow{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 10px 30px;
+    border: 2px solid #FAF9F6;
+    border-radius: 30px;
+    transition: 0.5s ease;
+    opacity: 0;
+    animation: slideleft 1s ease forwards;
+    animation-delay: 0.2s;
+
+}
+.Follow:hover{
+    background: rgb(235,147, 172);
+    color: rgb(0, 0, 0);
+    box-shadow: 0 0 20px rgb(235, 147, 172);
+}
+/**/ /* --- DÉFINITION DE L'ANIMATION POUR FAIRE APPARAÎTRE LE BOUTON --- */
+@keyframes slideleft {
+    0% {
+        transform: translateX(100px); /**/ /* Décalé de 100px vers la droite (hors champ) */
+        opacity: 0;                   /**/ /* Invisible au début */
+    }
+    100% {
+        transform: translateX(0);    /**/ /* À sa position finale (0px de décalage) */
+        opacity: 1;                  /**/ /* Complètement visible (opaque) */
+    }
+}
+/**/ /* --- FIN DÉFINITION ANIMATION --- */
+/* --- SECTION IDENTITÉ --- */
+.identite-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 120px 0;
+}
+
+
+/* --- CAROUSEL --- */
+.carousel-box {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 0 25px rgba(235,147,172,0.5);
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.carousel {
+  background-color: #0000002a; /* ou noir pur */
+}
+/* --- FLÈCHES --- */
+.arrow {
+  position: absolute;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  font-size: 30px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.arrow:hover {
+  background: rgb(235,147,172);
+  color: black;
+}
+
+.left { left: -50px; }
+.right { right: -50px; }
+/* --- CONTENEUR GLOBAL --- */
+.identite-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* --- TEXTE IDENTITÉ --- */
+.identite-text {
+  max-width: 700px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #e5e5e5;
+  font-weight: 300;
+}
+
+.identite-text strong {
+  color: rgb(235,147,172);
+  font-weight: 600;
+}
+
+.identite-text em {
+  font-style: italic;
+  opacity: 0.85;
+}
+/* --- BLOC PROJET --- */
+.project {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* espace entre les projets */
+.project + .project {
+  margin-top: 120px;
+}

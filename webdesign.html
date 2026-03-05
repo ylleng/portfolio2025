@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Design</title>
+
+  <link rel="stylesheet" href="identite.css">
+  <link rel="stylesheet" href="webdesign.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;1,400&family=Playfair+Display:ital@1&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR (INCHANGÉE) -->
+  <nav>
+    <h2 class="logo">Port<span class="blue">folio</span></h2>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="index.html#projects">PROJECTS</a></li>
+      <li><a href="index.html#ABOUTME">ABOUT ME</a></li>
+    </ul>
+    <a href="#" class="Follow">Follow Me</a>
+  </nav>
+
+  <main class="web-section">
+
+    <header class="web-header">
+      <h1>Web Design</h1>
+      <p>Maquettes, interfaces et prototype final.</p>
+    </header>
+
+    <!-- CAROUSEL SEUL (TOP) -->
+    <section class="web-hero">
+      <div class="web-carousel-block">
+        <div class="carousel-box">
+          <button class="arrow left" id="prev" type="button">‹</button>
+
+          <div class="carousel">
+            <img id="carousel-img" src="image/wb05.png" alt="Web design - visuel">
+          </div>
+
+          <button class="arrow right" id="next" type="button">›</button>
+        </div>
+
+        <p class="carousel-caption">
+          Maquettes Web design inspiré de site de Luxe.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2 COLONNES : gauche (wb03) / droite (wb09 + wb10) -->
+    <section class="web-cards">
+
+      <!-- CARD 1 : FIGMA HEVAH (GAUCHE) -->
+      <a class="web-card" target="_blank" rel="noopener noreferrer"
+         href="https://www.figma.com/design/2kd93vWuJOVuSbcFGQW1sI/HEVAH-MAQUETTES?node-id=0-1&t=jAyWiCZOfD3Xzlnw-1">
+        <div class="card-media">
+          <img src="image/wb03.png" alt="Maquettes Figma - HEVAH">
+          <div class="card-overlay">
+            <span class="badge">VOIR +</span>
+            <span class="sub">Ouvrir sur Figma (lecture)</span>
+          </div>
+        </div>
+        <div class="card-meta">
+          <h3>Maquettes Maison Hévah</h3>
+          <p>Travailler sur le luxe, c’est avant tout apprendre à raconter une histoire où chaque détail compte. 
+            Pour ce projet à l’IUT de Meaux, notre groupe et moi avons voulu créer bien plus qu'une marque : 
+            un véritable univers. Nous avons pris plaisir à naviguer entre l'analyse stratégique et la création pure, 
+            en passant par le design d'interface sur Figma. Ce projet a été le terrain idéal pour affirmer notre identité visuelle 
+            tout en respectant les exigences de prestige et de raffinement propres à ce secteur..</p>
+        </div>
+      </a>
+
+      <!-- COLONNE DROITE : wb09 + wb10 -->
+      <div class="web-stack">
+
+        <!-- CARD 2 : WEBDOC -->
+        <a class="web-card" target="_blank" rel="noopener noreferrer"
+           href="https://webdoc-gymnastique.alwaysdata.net/">
+          <div class="card-media">
+            <img src="image/web09.png" alt="Webdoc Gymnastique">
+            <div class="card-overlay">
+              <span class="badge">VOIR +</span>
+              <span class="sub">Voir le site en ligne</span>
+            </div>
+          </div>
+          <div class="card-meta">
+            <h3>Projet Webdocumentaire</h3>
+            <p>L'objectif de ce projet était de concevoir un web-documentaire interactif 
+                offrant une immersion complète dans un univers thématique. 
+                À travers une synergie de contenus vidéo, audio et photographiques,
+                 nous avons choisi d'explorer l'univers de la gymnastique, 
+                 en mettant l'accent sur la fluidité de la navigation et la richesse du récit multimédia.</p>
+          </div>
+        </a>
+
+        <!-- CARD 3 : FIGMA SUSHI -->
+        <a class="web-card" target="_blank" rel="noopener noreferrer"
+           href="https://www.figma.com/design/Pw1Td3aX1t2q10FO97T5mb/maquette_sushi?node-id=0-1&t=oDn9p6sLLcjQ3bcd-1">
+          <div class="card-media">
+            <img src="image/web10.png" alt="Maquette Sushi">
+            <div class="card-overlay">
+              <span class="badge">VOIR +</span>
+              <span class="sub">Voir la maquette Figma</span>
+            </div>
+          </div>
+          <div class="card-meta">
+            <h3>Maquette Sushi Kiyomi</h3>
+            <p>Développement d'une application web dynamique sous Angular dans le cadre de 
+                ma formation à l'IUT de Meaux. Ce projet portait sur la mise en place d'une architecture connectée,
+                 liant une base de données structurée à une interface utilisateur réactive, afin de maîtriser l'affichage
+                  et le traitement de données en temps réel.</p>
+          </div>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="webdesign.js"></script>
+</body>
+</html>

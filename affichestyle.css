@@ -1,0 +1,157 @@
+/* ================= RESET ================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* ================= BODY ================= */
+body{
+    background-color: #000000;
+    min-height: 100vh;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+    z-index: 1000;
+
+    background: rgba(241, 134, 164, 0.15);
+    backdrop-filter: blur(50px);
+    border-bottom: 1px solid rgba(235,147,172,0.25);
+}
+
+/* ================= LOGO ================= */
+.logo{
+    color: rgb(235, 147, 172);
+    font-size: 40px;
+}
+
+.blue{
+    color: white;
+    font-size: 25px;
+}
+
+/* ================= MENU ================= */
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover{
+    color: rgb(235,147,172);
+    transform: scale(1.1);
+}
+
+/* ================= BOUTON ================= */
+.Follow{
+    background: transparent;
+    color: white;
+    padding: 10px 26px;
+    border-radius: 30px;
+    border: 2px solid white;
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.Follow:hover{
+    background: rgb(235,147,172);
+    color: black;
+    box-shadow: 0 0 20px rgb(235,147,172);
+}
+
+/* ================= GALERIE ================= */
+.gallery{
+    margin-top: 160px; /* espace sous la nav */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 40px;
+    justify-items: center;
+}
+
+/* ================= FLYERS ================= */
+.flyer{
+    width: 280px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    animation: flyerAppear 0.8s ease forwards;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes flyerAppear{
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ================= ANIMATION EN CASCADE ================= */
+.flyer:nth-child(1){ animation-delay: 0.4s; }
+.flyer:nth-child(2){ animation-delay: 0.8s; }
+.flyer:nth-child(3){ animation-delay: 1.2s; }
+.flyer:nth-child(4){ animation-delay: 1.6s; }
+.flyer:nth-child(5){ animation-delay: 2.0s; }
+.flyer:nth-child(6){ animation-delay: 2.4s; }
+.flyer:nth-child(7){ animation-delay: 2.8s; }
+.flyer:nth-child(8){ animation-delay: 3.2s; }
+.flyer:nth-child(9){ animation-delay: 3.6s; }
+
+/* ================= HOVER ================= */
+.flyer:hover{
+    transform: scale(1.04);
+    transition: 0.4s ease;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px){
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px){
+    nav{
+        padding: 15px 30px;
+    }
+
+    .logo{
+        font-size: 28px;
+    }
+
+    .blue{
+        font-size: 18px;
+    }
+
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+
+    .flyer{
+        width: 240px;
+    }
+}
